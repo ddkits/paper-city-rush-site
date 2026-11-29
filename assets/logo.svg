@@ -15,23 +15,65 @@ Paper City Rush — © 2026 Reallexi LLC (https://papercity.reallexi.io). All ri
 </cc:Work>
 </rdf:RDF>
 </metadata>
-<g transform="translate(-18.947 -15.789) scale(1.57895)"><g transform="translate(-2.615 10) scale(0.09744)">
-  <!-- Paper City Rush mark: a folded paper crane in flight. Every shape is a flat facet with its
-       own tone — one sheet folded into planes. Transparent ground: the icon plate shows through. -->
-  <polygon points="520,470 330,210 470,300" fill="#f3d27c"/>
-  <polygon points="520,470 470,300 560,330" fill="#e3b858"/>
-  <polygon points="360,520 520,440 600,520" fill="#fbf4e6"/>
-  <polygon points="360,520 600,520 520,590" fill="#e9d8bd"/>
-  <polygon points="600,520 700,470 520,440" fill="#f2e4cb"/>
-  <polygon points="600,520 520,590 700,470" fill="#dcc6a2"/>
-  <polygon points="360,520 170,400 250,470" fill="#f6ecdc"/>
-  <polygon points="360,520 250,470 300,530" fill="#e2cfb1"/>
-  <polygon points="680,480 850,300 700,500" fill="#f8efe0"/>
-  <polygon points="700,500 850,300 720,510" fill="#e6d4b6"/>
-  <polygon points="850,300 910,318 842,322" fill="#e58a6e"/>
-  <polygon points="480,490 640,180 600,360" fill="#fbe3a6"/>
-  <polygon points="480,490 600,360 700,420" fill="#f1c565"/>
-  <polygon points="600,360 640,180 760,300" fill="#f6d27a"/>
-  <polygon points="600,360 760,300 700,420" fill="#e0ab4a"/>
-</g></g>
-<g transform="translate(150 34) scale(0.52)"><text x="0" y="100" text-anchor="start" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'DejaVu Sans', sans-serif" font-size="138.889" font-weight="600" letter-spacing="2.083" fill="#FFFFFF">Paper City Rush</text></g></svg>
+<defs>
+<linearGradient id="h-plate" x1="0" y1="0" x2="0.5" y2="1"><stop offset="0" stop-color="#35b7d0"/><stop offset="1" stop-color="#126c83"/></linearGradient>
+<linearGradient id="h-steel" x1="0.18" y1="0" x2="0.5" y2="1"><stop offset="0" stop-color="#F7FAFE"/><stop offset="0.42" stop-color="#D8E1EE"/><stop offset="1" stop-color="#8fb9bc"/></linearGradient>
+<linearGradient id="h-amber" x1="0" y1="0" x2="0.3" y2="1"><stop offset="0" stop-color="#ffe56d"/><stop offset="0.55" stop-color="#ffd35c"/><stop offset="1" stop-color="#f68a32"/></linearGradient>
+<linearGradient id="h-ink" x1="0.18" y1="0" x2="0.5" y2="1"><stop offset="0" stop-color="#287b8c"/><stop offset="0.45" stop-color="#1B2942"/><stop offset="1" stop-color="#0a2835"/></linearGradient>
+</defs>
+<g transform="translate(-18.947 -15.789) scale(1.57895)"><g transform="translate(12 18.972) scale(0.10556)">
+    <path d="M54 399 188 330 704 410 561 522 113 438Z" fill="#092f42" opacity=".2"/>
+    <path d="m26 192 109 13-81 19Z" fill="#fff4dc"/>
+    <path d="m60 147 94 23-62 12Z" fill="#ffe56d"/>
+    <path d="m14 252 80-2-48 23Z" fill="#9be9db"/>
+    <!-- The side shell is one folded strip, with a coral lower sill. -->
+    <path d="m44 246 121-44 51-110 133 69 53 129 131 65 20 106-470-106-55-67Z" fill="#ffb63d"/>
+    <path d="m44 246 121-44 237 88-44 58-269-26-61-34Z" fill="#ffe56d"/>
+    <path d="m89 322 269 26 175 7 20 106-470-106Z" fill="#ff8066"/>
+    <path d="m89 322 464 139-470-106-55-67Z" fill="#e95b51"/>
+    <path d="m62 250 326 57 143 56-3 24-454-106Z" fill="#fff4dc"/>
+    <!-- The roof and two glass planes describe a clear three-quarter car silhouette. -->
+    <path d="m216 92 130-48 136 56-133 61Z" fill="#fff4dc"/>
+    <path d="m216 92 130-48 3 117Z" fill="#ffe56d"/>
+    <path d="m346 44 136 56-133 61Z" fill="#ffcf56"/>
+    <path d="m179 205 49-88 105 59 43 96Z" fill="#123f54"/>
+    <path d="m179 205 49-88 12 111Z" fill="#2c8fa6"/>
+    <path d="m252 131 16 9-15 95-17-6Z" fill="#ffd35c"/>
+    <path d="m270 153 58 32 32 63-98-24Z" fill="#8ce0df"/>
+    <path d="m270 153 58 32-66 39Z" fill="#d2fbeb"/>
+    <path d="m349 161 133-61 73 114-153 76Z" fill="#ffcf56"/>
+    <path d="m369 171 108-48 51 88-120 58Z" fill="#195971"/>
+    <path d="m369 171 108-48-69 146Z" fill="#b5f4e8"/>
+    <path d="m477 123 51 88-120 58Z" fill="#51bed0"/>
+    <path d="m388 170 78-34-46 103Z" fill="#ecfff3" opacity=".5"/>
+    <!-- The folded bonnet, headlights and dark grille make the direction unmistakable. -->
+    <path d="m402 290 153-76 123 59-145 82Z" fill="#ffe56d"/>
+    <path d="m402 290 153-76-12 76Z" fill="#fff4dc"/>
+    <path d="m555 214 123 59-135 17Z" fill="#ffd35c"/>
+    <path d="m402 290 141 0-10 65Z" fill="#ffb63d"/>
+    <path d="m533 355 145-82 10 106-135 82Z" fill="#f87557"/>
+    <path d="m533 355 145-82-90 96-35 92Z" fill="#ff9f62"/>
+    <path d="m550 358 37-21 1 25-35 21Z" fill="#fffbe3"/>
+    <path d="m643 305 29-16 3 24-28 17Z" fill="#fffbe3"/>
+    <path d="m579 389 77-44 2 30-75 45Z" fill="#123f54"/>
+    <path d="m587 395 63-36 1 6-63 37Z" fill="#2e8096"/>
+    <path d="m553 432 135-79 0 26-135 82Z" fill="#c94446"/>
+    <path d="m72 281 20 6 3 21-20-5Z" fill="#e95b51"/>
+    <path d="m302 291 35 9-2 9-35-9Z" fill="#b8682e"/>
+    <path d="m388 238 30-14 19 15-29 17Z" fill="#ff8066"/>
+    <!-- Folded octagonal tyres and inset hubs, rather than toy-like round blobs. -->
+    <path d="m112 300 36-10 32 25 10 47-23 31-36 1-29-28-7-43Z" fill="#092f42"/>
+    <path d="m112 313 26-12 28 18 12 34-15 27-27 6-23-21-9-29Z" fill="#174b5c"/>
+    <path d="m125 326 16-8 19 13 7 23-11 17-19 4-15-15-5-20Z" fill="#fff4dc"/>
+    <path d="m141 318 19 13-23 44-15-15Z" fill="#b9eee0"/>
+    <path d="m134 338 10-5 9 9-3 13-11 4-7-10Z" fill="#245e72"/>
+    <path d="m412 391 39-13 33 24 12 47-25 36-38 6-29-27-9-42Z" fill="#092f42"/>
+    <path d="m415 407 28-14 30 21 12 35-17 29-29 6-26-23-8-30Z" fill="#174b5c"/>
+    <path d="m426 419 19-10 22 15 7 25-14 19-21 4-18-18-5-22Z" fill="#fff4dc"/>
+    <path d="m445 409 22 15-28 48-18-18Z" fill="#ffe56d"/>
+    <path d="m437 431 13-6 10 12-4 14-13 4-9-12Z" fill="#245e72"/>
+    <path d="m93 314 8-20 36-17 35 15 24 38-16-15-32-25-36 10Z" fill="#ffd35c"/>
+    <path d="m392 421 7-28 43-24 39 14 28 45-25-26-33-24-39 13Z" fill="#ffe56d"/>
+    <path d="m349 161 53 129 131 65M216 92l133 69M402 290l141 0 135-17" fill="none" stroke="#fffbe3" stroke-width="3" opacity=".5"/>
+  </g></g>
+<g transform="translate(150 34) scale(0.52)"><text x="0" y="100" text-anchor="start" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'DejaVu Sans', sans-serif" font-size="138.889" font-weight="600" letter-spacing="2.083" fill="#f4fbf8">Paper City Rush</text></g></svg>
